@@ -1,6 +1,6 @@
 # Sanjeevani — Hospital Appointment System
 
-**ITUE301 · Set A · Roll No: d25dce163 · Batch A**
+**ITUE301 · Set A · Roll No: d25dce163 · Batch C**
 
 Sanjeevani (सञ्जीवनी — the life-restoring herb of legend) is the appointment
 portal built for MedCare Plus, a private hospital. It lets patients browse
