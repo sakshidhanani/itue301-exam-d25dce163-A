@@ -1,0 +1,71 @@
+.appointment-card {
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.appointment-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.appointment-card-header h3 {
+  font-size: 19px;
+}
+
+.status-badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.status-pending {
+  background: var(--color-pending-bg);
+  color: var(--color-pending);
+}
+
+.status-confirmed {
+  background: var(--color-confirmed-bg);
+  color: var(--color-confirmed);
+}
+
+.status-cancelled {
+  background: var(--color-cancelled-bg);
+  color: var(--color-cancelled);
+}
+
+.appointment-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 0;
+}
+
+.appointment-details dt {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-ink-soft);
+  margin-bottom: 2px;
+}
+
+.appointment-details dd {
+  margin: 0;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+@media (max-width: 560px) {
+  .appointment-details {
+    grid-template-columns: 1fr;
+  }
+}

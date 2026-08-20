@@ -1,0 +1,63 @@
+.navbar {
+  background: var(--color-canopy);
+  color: var(--color-linen);
+}
+
+.navbar-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--color-linen);
+}
+
+.brand-mark {
+  color: var(--color-marigold);
+  font-size: 20px;
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 22px;
+  letter-spacing: 0.01em;
+}
+
+.nav-links {
+  display: flex;
+  gap: 6px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--color-linen);
+  opacity: 0.78;
+  font-weight: 500;
+  font-size: 14.5px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  transition: opacity 0.15s ease, background 0.15s ease;
+}
+
+.nav-link:hover {
+  opacity: 1;
+  background: rgba(241, 243, 233, 0.08);
+}
+
+.nav-link-active {
+  opacity: 1;
+  background: var(--color-marigold);
+  color: var(--color-canopy);
+  font-weight: 600;
+}

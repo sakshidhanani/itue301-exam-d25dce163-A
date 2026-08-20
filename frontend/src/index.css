@@ -1,0 +1,146 @@
+/* ============================================================
+   Sanjeevani — Design Tokens
+   Inspired by the botanical/herbal root of the name (सजीवनी —
+   the life-restoring herb from Indian epic tradition). The
+   palette leans on deep foliage green + marigold amber rather
+   than the generic cream/terracotta or dark/neon defaults.
+   ============================================================ */
+:root {
+  /* Color */
+  --color-canopy: #143A2C;      /* primary — deep forest green */
+  --color-canopy-light: #1F5C43;
+  --color-marigold: #E8A33D;    /* accent — warm amber */
+  --color-marigold-deep: #C8811E;
+  --color-linen: #F1F3E9;       /* background — soft sage-linen */
+  --color-ink: #10231A;         /* body text */
+  --color-ink-soft: #4A5C50;
+  --color-line: #D7DEC9;
+
+  --color-confirmed: #2A9D8F;
+  --color-confirmed-bg: #E4F4F1;
+  --color-pending: #C8811E;
+  --color-pending-bg: #FBEEDA;
+  --color-cancelled: #C1443A;
+  --color-cancelled-bg: #FBE7E4;
+
+  /* Type */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Work Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Layout */
+  --radius: 14px;
+  --shadow-soft: 0 8px 24px rgba(20, 58, 44, 0.10);
+  --max-width: 1120px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-linen);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  color: var(--color-canopy);
+  margin: 0 0 0.4em 0;
+  line-height: 1.1;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-marigold);
+  outline-offset: 2px;
+}
+
+.page {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-marigold-deep);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 24px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary {
+  background: var(--color-canopy);
+  color: var(--color-linen);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-soft);
+  background: var(--color-canopy-light);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1.5px solid var(--color-canopy);
+  color: var(--color-canopy);
+}
+
+.btn-outline:hover {
+  background: var(--color-canopy);
+  color: var(--color-linen);
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
